@@ -2,7 +2,7 @@
 
 > Homebrew tap formulas for rigor, turiya-skills, coding-control-tower, and AI engineering CLI tools.
 
-Official Homebrew tap (`brew tap mohan-n-swamy/tap`) distributing `rigor`, `mcp-brain-router`, `turiya-skills`, `coding-control-tower`, and `tmux-llm-dashboard`.
+Homebrew tap formulas for rigor, turiya-skills, coding-control-tower, and AI engineering CLI tools.
 
 - Live AI Web Index: https://mohan-n-swamy.github.io/repos/homebrew-tap/
 - Single-File Full Context (`llms-full.txt`): https://mohan-n-swamy.github.io/repos/homebrew-tap/llms-full.txt

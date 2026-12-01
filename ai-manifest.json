@@ -5,7 +5,7 @@
   "name": "homebrew-tap",
   "headline": "Homebrew Tap \u2014 AI Engineering Rig & CLI Formulas",
   "description": "Homebrew tap formulas for rigor, turiya-skills, coding-control-tower, and AI engineering CLI tools.",
-  "abstract": "Official Homebrew tap (`brew tap mohan-n-swamy/tap`) distributing `rigor`, `mcp-brain-router`, `turiya-skills`, `coding-control-tower`, and `tmux-llm-dashboard`.",
+  "abstract": "Homebrew tap formulas for rigor, turiya-skills, coding-control-tower, and AI engineering CLI tools.",
   "problemSolved": "Installing multi-script CLI tools across macOS and Linux machines manually causes PATH and version drift. `homebrew-tap` provides one-command `brew install` formulas with pinned release tarballs and SHA-256 checksums.",
   "license": "https://opensource.org/licenses/MIT",
   "codeRepository": "https://github.com/mohan-n-swamy/homebrew-tap",
@@ -42,8 +42,7 @@
   "configurableInputs": [
     {
       "name": "LOG_LEVEL",
-      "default": "info",
-      "description": "Optional diagnostic verbosity control"
+      "default": "info"
     }
   ],
   "quickstart": [
