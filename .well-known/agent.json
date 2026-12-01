@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "name": "homebrew-tap",
+  "title": "Homebrew Tap \u2014 AI Engineering Rig & CLI Formulas",
+  "description": "Homebrew tap formulas for rigor, turiya-skills, coding-control-tower, and AI engineering CLI tools.",
+  "license": "MIT",
+  "url": "https://mohan-n-swamy.github.io/repos/homebrew-tap/",
+  "repository": "https://github.com/mohan-n-swamy/homebrew-tap",
+  "documentationUrl": "https://mohan-n-swamy.github.io/repos/homebrew-tap/llms-full.txt",
+  "llmsTxtUrl": "https://mohan-n-swamy.github.io/repos/homebrew-tap/llms.txt",
+  "aiManifestUrl": "https://mohan-n-swamy.github.io/repos/homebrew-tap/ai-manifest.json",
+  "capabilities": [
+    "Official Homebrew tap (`brew tap mohan-n-swamy/tap`) distributing `rigor`, `mcp-brain-router`, `turiya-skills`, `coding-control-tower`, and `tmux-llm-dashboard`.",
+    "Complete human and machine documentation pack (`AI-README.md`, `llms.txt`, `AGENTS.md`, `PRD`, `PR-FAQ`, `HLD`, `LLD`, `RESEARCH-2026`)."
+  ],
+  "keywords": [
+    "homebrew",
+    "homebrew-tap",
+    "claude-code",
+    "developer-tools",
+    "cli",
+    "macos",
+    "linux",
+    "ai-agents"
+  ]
+}

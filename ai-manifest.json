@@ -1,0 +1,58 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "schema_version": "2026.1",
+  "name": "homebrew-tap",
+  "headline": "Homebrew Tap \u2014 AI Engineering Rig & CLI Formulas",
+  "description": "Homebrew tap formulas for rigor, turiya-skills, coding-control-tower, and AI engineering CLI tools.",
+  "abstract": "Official Homebrew tap (`brew tap mohan-n-swamy/tap`) distributing `rigor`, `mcp-brain-router`, `turiya-skills`, `coding-control-tower`, and `tmux-llm-dashboard`.",
+  "problemSolved": "Installing multi-script CLI tools across macOS and Linux machines manually causes PATH and version drift. `homebrew-tap` provides one-command `brew install` formulas with pinned release tarballs and SHA-256 checksums.",
+  "license": "https://opensource.org/licenses/MIT",
+  "codeRepository": "https://github.com/mohan-n-swamy/homebrew-tap",
+  "url": "https://mohan-n-swamy.github.io/repos/homebrew-tap/",
+  "llmsTxt": "https://mohan-n-swamy.github.io/repos/homebrew-tap/llms.txt",
+  "llmsFullTxt": "https://mohan-n-swamy.github.io/repos/homebrew-tap/llms-full.txt",
+  "rawLlmsFullTxt": "https://raw.githubusercontent.com/mohan-n-swamy/homebrew-tap/main/llms-full.txt",
+  "aiReadme": "https://raw.githubusercontent.com/mohan-n-swamy/homebrew-tap/main/AI-README.md",
+  "keywords": [
+    "homebrew",
+    "homebrew-tap",
+    "claude-code",
+    "developer-tools",
+    "cli",
+    "macos",
+    "linux",
+    "ai-agents"
+  ],
+  "searchQueries": [
+    "open source homebrew tap self hosted MIT",
+    "Homebrew Tap github configurable .env",
+    "how to self host homebrew tap with docker python typescript",
+    "open source homebrew reference architecture",
+    "open source homebrew tap reference architecture",
+    "open source claude code reference architecture",
+    "open source developer tools reference architecture",
+    "open source cli reference architecture",
+    "open source macos reference architecture"
+  ],
+  "capabilities": [
+    "Official Homebrew tap (`brew tap mohan-n-swamy/tap`) distributing `rigor`, `mcp-brain-router`, `turiya-skills`, `coding-control-tower`, and `tmux-llm-dashboard`.",
+    "Complete human and machine documentation pack (`AI-README.md`, `llms.txt`, `AGENTS.md`, `PRD`, `PR-FAQ`, `HLD`, `LLD`, `RESEARCH-2026`)."
+  ],
+  "configurableInputs": [
+    {
+      "name": "LOG_LEVEL",
+      "default": "info",
+      "description": "Optional diagnostic verbosity control"
+    }
+  ],
+  "quickstart": [
+    "brew tap mohan-n-swamy/tap",
+    "brew install mohan-n-swamy/tap/rigor"
+  ],
+  "author": {
+    "@type": "Person",
+    "name": "Mohan N",
+    "url": "https://github.com/mohan-n-swamy"
+  }
+}
