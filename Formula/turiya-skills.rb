@@ -1,8 +1,8 @@
 class TuriyaSkills < Formula
   desc "Claude Code skills, hooks and a gated build workflow from the book Same Starting Line"
   homepage "https://github.com/mohan-n-swamy/turiya-companion-kit"
-  url "https://github.com/mohan-n-swamy/turiya-companion-kit/archive/refs/tags/v0.3.1.tar.gz"
-  sha256 "bdc2a62cfd9270f11c1ac0cf161473758547e2febf0d86ae478206bbee79f566"
+  url "https://github.com/mohan-n-swamy/turiya-companion-kit/archive/refs/tags/v0.4.0.tar.gz"
+  sha256 "86bc62b7d268233c344f7d67291fbac09ba5cae89d417d15974eb708d854fabd"
   license "MIT"
 
   depends_on "jq"
@@ -23,8 +23,15 @@ class TuriyaSkills < Formula
       The kit is installed under:
         #{libexec}
 
-      Copy the 32 skills into ~/.claude/skills (existing ones are never overwritten):
+      Copy the 46 skills into ~/.claude/skills (existing ones are never overwritten):
         turiya-skills
+
+      After brew upgrade, refresh the kit's own skills, hooks and workflows
+      (your other skills are never touched):
+        turiya-skills --update          # add --harness if you use the pipeline
+
+      Using the Claude app instead of Claude Code? See INSTALL-WITH-CLAUDE.md:
+        #{libexec}/INSTALL-WITH-CLAUDE.md
 
       Also install the 9 hooks into ~/.claude/hooks and print the settings.json
       wiring (it never edits settings.json for you):
@@ -49,11 +56,14 @@ class TuriyaSkills < Formula
     assert_predicate libexec/"hooks", :directory?
     assert_predicate bin/"turiya-skills", :executable?
     assert_equal 32, (libexec/"skills/core").children.count(&:directory?)
+    assert_equal 14, (libexec/"skills/2026-wave").children.count(&:directory?)
     assert_equal 9, Dir[libexec/"hooks/*.sh"].count
     assert_predicate libexec/"workflows/manufacture.js", :exist?
     ENV["HOME"] = testpath
     system bin/"turiya-skills", "--harness"
-    assert_equal 32, (testpath/".claude/skills").children.count(&:directory?)
+    assert_equal 46, (testpath/".claude/skills").children.count(&:directory?)
+    system bin/"turiya-skills", "--update"
+    assert_equal 46, (testpath/".claude/skills").children.count(&:directory?)
     assert_predicate testpath/".claude/workflows/manufacture.js", :exist?
     refute_predicate testpath/".claude/settings.json", :exist?
   end
