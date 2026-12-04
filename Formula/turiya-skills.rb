@@ -23,7 +23,7 @@ class TuriyaSkills < Formula
       The kit is installed under:
         #{libexec}
 
-      Copy the 46 skills into ~/.claude/skills (existing ones are never overwritten):
+      Copy the 45 skills into ~/.claude/skills (existing ones are never overwritten):
         turiya-skills
 
       After brew upgrade, refresh the kit's own skills, hooks and workflows
@@ -56,14 +56,14 @@ class TuriyaSkills < Formula
     assert_predicate libexec/"hooks", :directory?
     assert_predicate bin/"turiya-skills", :executable?
     assert_equal 32, (libexec/"skills/core").children.count(&:directory?)
-    assert_equal 14, (libexec/"skills/2026-wave").children.count(&:directory?)
+    assert_equal 13, (libexec/"skills/2026-wave").children.count(&:directory?)
     assert_equal 9, Dir[libexec/"hooks/*.sh"].count
     assert_predicate libexec/"workflows/manufacture.js", :exist?
     ENV["HOME"] = testpath
     system bin/"turiya-skills", "--harness"
-    assert_equal 46, (testpath/".claude/skills").children.count(&:directory?)
+    assert_equal 45, (testpath/".claude/skills").children.count(&:directory?)
     system bin/"turiya-skills", "--update"
-    assert_equal 46, (testpath/".claude/skills").children.count(&:directory?)
+    assert_equal 45, (testpath/".claude/skills").children.count(&:directory?)
     assert_predicate testpath/".claude/workflows/manufacture.js", :exist?
     refute_predicate testpath/".claude/settings.json", :exist?
   end
