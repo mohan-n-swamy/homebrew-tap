@@ -2,7 +2,7 @@ class TuriyaSkills < Formula
   desc "Claude Code skills, hooks and a gated build workflow from the book Same Starting Line"
   homepage "https://github.com/mohan-n-swamy/turiya-companion-kit"
   url "https://github.com/mohan-n-swamy/turiya-companion-kit/archive/refs/tags/v0.4.0.tar.gz"
-  sha256 "86bc62b7d268233c344f7d67291fbac09ba5cae89d417d15974eb708d854fabd"
+  sha256 "40b4eebfa315e5dfad89f96d3ee2eecc175fff63c2a66d41eef6cef75430d837"
   license "MIT"
 
   depends_on "jq"
